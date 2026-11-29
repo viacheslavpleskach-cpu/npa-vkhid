@@ -1,0 +1,80 @@
+{
+ "dni": {
+  "2026-11-24": {
+   "status": "zaversheno",
+   "fixed": 0,
+   "kept": 0,
+   "failed": 0,
+   "mib": 150.01,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 4651-17)",
+   "changed_files": 0,
+   "finished": "2026-11-24T22:48:21"
+  },
+  "2026-11-25": {
+   "status": "zaversheno",
+   "fixed": 70,
+   "kept": 1,
+   "failed": 0,
+   "mib": 150.01,
+   "current": "—",
+   "weekly": true,
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 1618-15)",
+   "changed_files": 75,
+   "finished": "2026-11-25T07:59:48"
+  },
+  "2026-11-26": {
+   "status": "zaversheno",
+   "fixed": 164,
+   "kept": 4,
+   "failed": 20,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 2341-14)",
+   "changed_files": 166,
+   "finished": "2026-11-26T09:05:01"
+  },
+  "2026-11-27": {
+   "status": "zaversheno",
+   "fixed": 163,
+   "kept": 2,
+   "failed": 0,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 2341-14)",
+   "changed_files": 165,
+   "finished": "2026-11-27T08:18:17"
+  },
+  "2026-11-28": {
+   "status": "zaversheno",
+   "fixed": 145,
+   "kept": 20,
+   "failed": 0,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 2747-15)",
+   "changed_files": 147,
+   "finished": "2026-11-28T10:08:08"
+  },
+  "2026-11-29": {
+   "status": "zaversheno",
+   "fixed": 105,
+   "kept": 5,
+   "failed": 0,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 8073-10)",
+   "changed_files": 108,
+   "finished": "2026-11-29T09:15:33"
+  }
+ },
+ "legacy_left": 2492,
+ "days_left": 9,
+ "ostannia_tyzhneva": "2026-11-25"
+}

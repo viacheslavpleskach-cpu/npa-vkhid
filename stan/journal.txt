@@ -1,0 +1,132 @@
+
+=== 24.11.2026 22:46:46 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+З GitHub (e776346): скрипти, картки; тексти з api_text_issue: 12
+Рахую контрольні суми файлів даних (стан на початок дня)…
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (8 с)
+  sync_changed: exit=2 (0 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (4 с)
+  verify_stan: exit=0 (8 с)
+Готово: Замінено 0, залишено 0. Залишилось 3171 (≈ 15 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 25.11.2026 07:45:35 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Є ненадіслані результати (2026-11-24) — оновлення з GitHub пропущено.
+Рахую контрольні суми файлів даних (стан на початок дня)…
+
+=== 25.11.2026 07:45:39 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Інший запуск ще триває (.lock) — вихід.
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (8 с)
+  sync_changed: exit=0 (39 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (684 с)
+  repair_1618-15: exit=1 (20 с)
+  verify_stan: exit=0 (9 с)
+Готово: Замінено 70, залишено 1, перевірено нові редакції. Залишилось 3100 (≈ 14 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 25.11.2026 19:19:42 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 25.11.2026 19:19:48 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 25.11.2026 22:55:52 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 25.11.2026 22:55:57 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 26.11.2026 08:36:23 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Є ненадіслані результати (2026-11-24, 2026-11-25) — оновлення з GitHub пропущено.
+Рахую контрольні суми файлів даних (стан на початок дня)…
+
+=== 26.11.2026 08:36:32 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Інший запуск ще триває (.lock) — вихід.
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (10 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (1 с)
+  repair_1618-15: exit=1 (983 с)
+  repair_2341-14: exit=1 (616 с)
+  verify_stan: exit=0 (9 с)
+Готово: Замінено 164, залишено 4. Залишилось 2932 (≈ 13 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 26.11.2026 19:23:25 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 26.11.2026 19:23:31 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 27.11.2026 07:50:48 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+
+=== 27.11.2026 07:50:54 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Інший запуск ще триває (.lock) — вихід.
+З GitHub (b538652): скрипти, картки; тексти з api_text_issue: 17
+Рахую контрольні суми файлів даних (стан на початок дня)…
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (9 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (1 с)
+  repair_1618-15: exit=1 (165 с)
+  repair_2341-14: exit=1 (1374 с)
+  verify_stan: exit=0 (9 с)
+Готово: Замінено 163, залишено 2. Залишилось 2767 (≈ 11 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 27.11.2026 23:25:17 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 27.11.2026 23:25:20 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 28.11.2026 09:33:38 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+
+=== 28.11.2026 09:33:43 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Інший запуск ще триває (.lock) — вихід.
+З GitHub (82a3a23): скрипти, картки; тексти з api_text_issue: 19
+Рахую контрольні суми файлів даних (стан на початок дня)…
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (9 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (1 с)
+  repair_1618-15: exit=1 (0 с)
+  repair_2341-14: exit=1 (386 с)
+  repair_2747-15: exit=1 (1568 с)
+  verify_stan: exit=0 (13 с)
+Готово: Замінено 145, залишено 20. Залишилось 2602 (≈ 10 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 28.11.2026 18:29:45 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 28.11.2026 18:29:48 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
+
+=== 29.11.2026 08:48:44 · архів C:\Users\user\Documents\npa_full\npa-arkhiv
+З GitHub (95dad90): скрипти, картки; тексти з api_text_issue: 39
+Рахую контрольні суми файлів даних (стан на початок дня)…
+  version: exit=0 (0 с)
+  verify_stan: exit=0 (9 с)
+  repair_254к_96-вр: exit=1 (0 с)
+  repair_1798-19: exit=1 (0 с)
+  repair_1402-19: exit=1 (0 с)
+  repair_4651-17: exit=1 (1 с)
+  repair_1618-15: exit=1 (0 с)
+  repair_2341-14: exit=1 (1 с)
+  repair_2747-15: exit=1 (116 с)
+  repair_995_004: exit=0 (78 с)
+  repair_8073-10: exit=1 (1295 с)
+  verify_stan: exit=0 (10 с)
+Готово: Замінено 105, залишено 5. Залишилось 2492 (≈ 9 дн.). Відкрийте Claude і напишіть «готово» в чаті СДІ.
+
+=== 29.11.2026 09:31:58 · архів /data/npa-arkhiv
+Порцію за сьогодні вже завершено — вихід.
