@@ -72,9 +72,21 @@
    "stopped": "бюджет трафіку (акт 8073-10)",
    "changed_files": 108,
    "finished": "2026-11-29T09:15:33"
+  },
+  "2026-11-30": {
+   "status": "zaversheno",
+   "fixed": 202,
+   "kept": 1,
+   "failed": 0,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 80731-10)",
+   "changed_files": 204,
+   "finished": "2026-11-30T08:26:25"
   }
  },
- "legacy_left": 2492,
- "days_left": 9,
+ "legacy_left": 2289,
+ "days_left": 8,
  "ostannia_tyzhneva": "2026-11-25"
 }

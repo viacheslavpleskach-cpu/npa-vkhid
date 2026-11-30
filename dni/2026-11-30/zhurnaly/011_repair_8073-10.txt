@@ -1,0 +1,42 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-11-30/http_requests.jsonl verify --nreg 8073-10 --repair --include-legacy
+
+8073-10        povna  verified 90, legacy_unverified 31
+
+Разом: verified 90, legacy_unverified 31, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+8073-10 20220105: відновлено (legacy_unverified → verified)
+8073-10 20220211: відновлено (legacy_unverified → verified)
+8073-10 20220317: відновлено (legacy_unverified → verified)
+8073-10 20220427: відновлено (legacy_unverified → verified)
+8073-10 20220526: відновлено (legacy_unverified → verified)
+8073-10 20220716: відновлено (legacy_unverified → verified)
+8073-10 20221026: відновлено (legacy_unverified → verified)
+8073-10 20221029: відновлено (legacy_unverified → verified)
+8073-10 20221106: відновлено (legacy_unverified → verified)
+8073-10 20221223: відновлено (legacy_unverified → verified)
+8073-10 20221229: відновлено (legacy_unverified → verified)
+8073-10 20230127: відновлено (legacy_unverified → verified)
+8073-10 20230320: відновлено (legacy_unverified → verified)
+8073-10 20230415: відновлено (legacy_unverified → verified)
+8073-10 20230729: відновлено (legacy_unverified → verified)
+8073-10 20230820: відновлено (legacy_unverified → verified)
+8073-10 20231014: відновлено (legacy_unverified → verified)
+8073-10 20240519: відновлено (legacy_unverified → verified)
+8073-10 20240623: відновлено (legacy_unverified → verified)
+8073-10 20240809: відновлено (legacy_unverified → verified)
+8073-10 20241025: відновлено (legacy_unverified → verified)
+8073-10 20241219: відновлено (legacy_unverified → verified)
+8073-10 20250201: відновлено (legacy_unverified → verified)
+8073-10 20250417: відновлено (legacy_unverified → verified)
+8073-10 20250614: відновлено (legacy_unverified → verified)
+8073-10 20250717: відновлено (legacy_unverified → verified)
+8073-10 20250901: відновлено (legacy_unverified → verified)
+8073-10 20261115: залишено старий текст — TXT API втрачає верхні індекси (14-1, 14-2, 14-3, 24-1, 27-1); HTML API: зміст HTML відрізняється від TXT біля «ідеозапису), встановлюються статтями 2791-2798 цього Кодексу. {Стаття 33 із змін»; старий: …вуютьсязаходивпливу,передбаченістаттею24-1цьогоКодексу.Уразівчиненняособамивікомвідшістнадцятидовісі… / API: …вуютьсязаходивпливу,передбаченістаттею241цьогоКодексу.Уразівчиненняособамивікомвідшістнадцятидовісім…
+8073-10 30000101: умовна редакція — потрібен --include-conditional; пропущено
+8073-10 30000102: умовна редакція — потрібен --include-conditional; пропущено
+8073-10 30000103: умовна редакція — потрібен --include-conditional; пропущено
+Ціль: 31; відновлено: 27; залишено старий текст: 1; не вдалося: 0; пропущено: 3; залишилося невідновленими: 3
+  HTTP-запитів: 29; завантажено 48.55 MiB (після декомпресії; може відрізнятися від обліку сервера); 304: 0; з кешу: 0; перервано: 0; невдалих: 0
+  використано локального бюджету за добу: 48.55 / 150 MiB
+
+>> exit=1

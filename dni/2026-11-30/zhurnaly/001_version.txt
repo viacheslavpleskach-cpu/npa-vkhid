@@ -1,0 +1,5 @@
+$ /usr/local/bin/python -c import sys; sys.path.insert(0, r'/data/npa-arkhiv/skrypty'); import sync_api_v4_1 as s; print(s.VERSION)
+
+4.2.0
+
+>> exit=0
