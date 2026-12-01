@@ -1,0 +1,12 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-12-01/http_requests.jsonl verify --nreg 1798-19 --repair --include-legacy
+
+1798-19        povna  verified 15, legacy_unverified 1
+
+Разом: verified 15, legacy_unverified 1, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+1798-19 20260625: текст API раніше визнано неточним (TXT API втрачає верхні індекси (напр. «Стаття 151» замість «Стаття 15-1»); залиш…); пропущено (повторно — лише з --force)
+Ціль: 1; відновлено: 0; залишено старий текст: 0; не вдалося: 0; пропущено: 1; залишилося невідновленими: 1
+  HTTP-запитів: 0; завантажено 0.00 MiB (після декомпресії; може відрізнятися від обліку сервера); 304: 0; з кешу: 0; перервано: 0; невдалих: 0
+  використано локального бюджету за добу: 0.00 / 150 MiB
+
+>> exit=1
