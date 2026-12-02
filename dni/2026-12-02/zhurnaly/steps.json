@@ -1,0 +1,98 @@
+[
+ {
+  "step": "version",
+  "exit": 0,
+  "seconds": 0,
+  "log": "001_version.txt"
+ },
+ {
+  "step": "verify_stan",
+  "exit": 0,
+  "seconds": 10,
+  "log": "002_verify_stan.txt"
+ },
+ {
+  "step": "sync_changed",
+  "exit": 0,
+  "seconds": 174,
+  "log": "003_sync_changed.txt"
+ },
+ {
+  "step": "repair_254к_96-вр",
+  "exit": 1,
+  "seconds": 0,
+  "log": "004_repair_254к_96-вр.txt"
+ },
+ {
+  "step": "repair_1798-19",
+  "exit": 1,
+  "seconds": 0,
+  "log": "005_repair_1798-19.txt"
+ },
+ {
+  "step": "repair_1402-19",
+  "exit": 1,
+  "seconds": 0,
+  "log": "006_repair_1402-19.txt"
+ },
+ {
+  "step": "repair_4651-17",
+  "exit": 1,
+  "seconds": 1,
+  "log": "007_repair_4651-17.txt"
+ },
+ {
+  "step": "repair_1618-15",
+  "exit": 1,
+  "seconds": 0,
+  "log": "008_repair_1618-15.txt"
+ },
+ {
+  "step": "repair_2341-14",
+  "exit": 1,
+  "seconds": 1,
+  "log": "009_repair_2341-14.txt"
+ },
+ {
+  "step": "repair_2747-15",
+  "exit": 1,
+  "seconds": 1,
+  "log": "010_repair_2747-15.txt"
+ },
+ {
+  "step": "repair_995_004",
+  "exit": 1,
+  "seconds": 0,
+  "log": "011_repair_995_004.txt"
+ },
+ {
+  "step": "repair_8073-10",
+  "exit": 1,
+  "seconds": 1,
+  "log": "012_repair_8073-10.txt"
+ },
+ {
+  "step": "repair_80731-10",
+  "exit": 1,
+  "seconds": 1,
+  "log": "013_repair_80731-10.txt"
+ },
+ {
+  "step": "repair_80732-10",
+  "exit": 1,
+  "seconds": 1987,
+  "log": "014_repair_80732-10.txt"
+ },
+ {
+  "step": "repair_435-15",
+  "exit": 1,
+  "seconds": 223,
+  "log": "015_repair_435-15.txt"
+ },
+ {
+  "step": "verify_stan",
+  "exit": 0,
+  "seconds": 11,
+  "log": "016_verify_stan.txt"
+ }
+]

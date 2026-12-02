@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-02",
+ "changed": [
+  {
+   "path": "akty/1700-18/kartka.json",
+   "sha256": "cb0b4102fe15cb876e66a21a9ec15ffd27d002033ba1daa0dcbc508ab469cb01",
+   "new": false
+  },
+  {
+   "path": "akty/1700-18/red/20261128.txt",
+   "sha256": "3fb88ffb6d5fecf2199da6afa3173d4f14c6cec2dce63fb213bb23beb5419276",
+   "new": true
+  },
+  {
+   "path": "akty/2341-14/kartka.json",
+   "sha256": "73c8ef0ef52a5b50e8ce2ff5d45fe87bbf3c1f277e6b6994537399062708078b",
+   "new": false
+  },
+  {
+   "path": "akty/2341-14/red/20261128.txt",
+   "sha256": "9509f5dab286010f5980505ea64365954ac77a2db3de1fdca97cd94c24ec572d",
+   "new": true
+  },
+  {
+   "path": "akty/2755-17/kartka.json",
+   "sha256": "760c1ab17f6fa4f4085116912638c65caa497c37b50bb09468b1efcbdb9f9da8",
+   "new": false
+  },
+  {
+   "path": "akty/2755-17/red/20261128.txt",
+   "sha256": "b9ae9d0d5ce02a0125c5252f5b30807a94ac7ebfe385139b121b13b197b50c3f",
+   "new": true
+  },
+  {
+   "path": "akty/435-15/kartka.json",
+   "sha256": "4e0b6a149f3cab6d35586b613cc322930ead10a3f224c8d496e0135c0b1eb659",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20030116.txt",
+   "sha256": "78292e1cd6035d3dfd9ec1df11524736cc1c15b78ec92d9346e49657f71e9ca9",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20040101.txt",
+   "sha256": "41b290c82348cbd78868c4efe87ec0bcce8f73f16e231e085891b8acc3a61d75",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20041123.txt",
+   "sha256": "5171a89426b27664427e953aa61b28f5137667dd6b5475bf860632944069e57b",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050101.txt",
+   "sha256": "e59cdaf6e8a3a170d3e975fa4385eaeec74efa4bb3289616af6ab69f7cbfc427",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050322.txt",
+   "sha256": "40cf98db2592d2278a97d147c674f9c21c42bc3e5ffe93420c1b98b5ace8829d",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050401.txt",
+   "sha256": "122331ee91e4a85c5eb201248b0136a537d625c1a1875b0028bc65722618e532",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050625.txt",
+   "sha256": "42464899e2538249f8783a7126a43b178df826de07d50c960e181e7af4f7b80a",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050722.txt",
+   "sha256": "d1b3ed20f057d1ac9f2608f71fb9d651eec86ee18d7e502716b0ea5379d345f3",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050726.txt",
+   "sha256": "7d40c98822335325f0461c59fc681198f965bc8686ae90f95747a5bd391ae5df",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20050929.txt",
+   "sha256": "be3cd181375670526fc02711d82fd5cc69204c11e710d505d286890ce36d681d",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20060101.txt",
+   "sha256": "12af949c198fd0c579ae6a5e770959517365b08121a3f6e0ad97ae813b68aaa9",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20060114.txt",
+   "sha256": "c42024a339458db7a11dc6f0ef915d00b412cd22babc371219fb150f24b6dd37",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20060220.txt",
+   "sha256": "1850d68f366596130c17446cd21eaa55b202bca81d65b806af938e1bbaee93e9",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20060512.txt",
+   "sha256": "626231d96e01e62a18d24b66318dd741b4ffa789e130d6fb55e8eeeef46618b4",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20060930.txt",
+   "sha256": "22b00da99e06ddd2b4da7e422d15ef5723cd8bf9eefebd789ea36dced945e631",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20061018.txt",
+   "sha256": "731bcd5b46243b275c5a0c45975acc4a89bbe89186631b29656f1a8168481658",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20070110.txt",
+   "sha256": "f369d549e16a0e91b0dfd857c716c396cfa34c6d97b07c86cbef75e8d79fa785",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20070116.txt",
+   "sha256": "a9934f11cb911245c375ddb295d9733cb99711c6949189b11fd0553494c943a3",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20070614.txt",
+   "sha256": "9bac3baca11096ba9882bf1e77bc9f6d4634f881b7eb93d543f81406c0ead51f",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20080412.txt",
+   "sha256": "298d91d6c8417aea25d8f089b80809363e1854c34a50dda9dfc40c8bd9adc6ea",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20081014.txt",
+   "sha256": "7b0b494bda27ee37e8a8f249fcdacc375ab2f1fdb8608c3d432b01a2a2905f5f",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20090109.txt",
+   "sha256": "6aeb6668bd4ca8b79357b17d3f332c2981f92c999cec8ca3c615a452b8244206",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20090114.txt",
+   "sha256": "46660c62a2cb79efde6538c4e2f9402c77c8472a13e52a6ff3011321d74eb00e",
+   "new": false
+  },
+  {
+   "path": "akty/435-15/red/20090312.txt",
+   "sha256": "e60b17a589f878520940445da84ef149e43cb13663e2d59c3deae44c00eb51d2",
+   "new": false
+  },
+  {
+   "path": "akty/4651-17/kartka.json",
+   "sha256": "0bd9b88cf423caf577a33446d84ebba7809a15643e5db7bae5209a0c8944a676",
+   "new": false
+  },
+  {
+   "path": "akty/4651-17/red/20261128.txt",
+   "sha256": "b6413ae21a445606dfe19de038e5792c49417d97dd9037a9b213ec638053ef52",
+   "new": true
+  },
+  {
+   "path": "akty/80732-10/kartka.json",
+   "sha256": "46ba688b7375cb45112ddeaeb94eeda5c95733a385a2cf7fb734dff747ffe944",
+   "new": false
+  },
+  {
+   "path": "dani/perevirka.json",
+   "sha256": "81429e3f083ae340f13ad61c7ce8667a46bc416188c6e8bea0122ad229a7e4bf",
+   "new": false
+  }
+ ],
+ "deleted": [],
+ "stopped": "бюджет трафіку (акт 435-15)",
+ "weekly_sync": true
+}

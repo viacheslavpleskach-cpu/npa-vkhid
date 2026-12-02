@@ -1,0 +1,36 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-12-02/http_requests.jsonl verify --nreg 435-15 --repair --include-legacy
+
+435-15         povna  legacy_unverified 184
+
+Разом: verified 0, legacy_unverified 184, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+435-15 20030116: відновлено (legacy_unverified → verified)
+435-15 20040101: відновлено (legacy_unverified → verified)
+435-15 20041123: відновлено (legacy_unverified → verified)
+435-15 20050101: відновлено (legacy_unverified → verified)
+435-15 20050322: відновлено (legacy_unverified → verified)
+435-15 20050401: відновлено (legacy_unverified → verified)
+435-15 20050625: відновлено (legacy_unverified → verified)
+435-15 20050722: відновлено (legacy_unverified → verified)
+435-15 20050726: відновлено (legacy_unverified → verified)
+435-15 20050929: відновлено (legacy_unverified → verified)
+435-15 20060101: відновлено (legacy_unverified → verified)
+435-15 20060114: відновлено (legacy_unverified → verified)
+435-15 20060220: відновлено (legacy_unverified → verified)
+435-15 20060512: відновлено (legacy_unverified → verified)
+435-15 20060930: відновлено (legacy_unverified → verified)
+435-15 20061018: відновлено (legacy_unverified → verified)
+435-15 20070110: відновлено (legacy_unverified → verified)
+435-15 20070116: відновлено (legacy_unverified → verified)
+435-15 20070614: відновлено (legacy_unverified → verified)
+435-15 20080412: відновлено (legacy_unverified → verified)
+435-15 20081014: відновлено (legacy_unverified → verified)
+435-15 20090109: відновлено (legacy_unverified → verified)
+435-15 20090114: відновлено (legacy_unverified → verified)
+435-15 20090312: відновлено (legacy_unverified → verified)
+ЗУПИНКА ЗА БЮДЖЕТОМ: Потік https://data.rada.gov.ua/laws/show/435-15/ed20090328.txt перевищив локальний бюджет; отримано 1.13 MiB.
+Ціль: 184; відновлено: 24; залишено старий текст: 0; не вдалося: 0; пропущено: 0; залишилося невідновленими: 160 (зупинка: бюджет трафіку)
+  HTTP-запитів: 25; завантажено 34.90 MiB (після декомпресії; може відрізнятися від обліку сервера); 304: 0; з кешу: 0; перервано: 1; невдалих: 0
+  використано локального бюджету за добу: 150.00 / 150 MiB
+
+>> exit=1
