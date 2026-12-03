@@ -1,0 +1,59 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-12-03/http_requests.jsonl verify --json /data/out_v41/legacy/2026-12-03/verify_stan.json
+
+254к/96-вр     povna  verified 9, legacy_unverified 1
+1798-19        povna  verified 15, legacy_unverified 1
+1402-19        povna  verified 36, legacy_unverified 1
+4651-17        povna  verified 125, legacy_unverified 10
+1618-15        povna  verified 118, legacy_unverified 4
+2341-14        povna  verified 228, legacy_unverified 18
+2747-15        povna  verified 140, legacy_unverified 9
+995_004        povna  verified 5, legacy_unverified 4
+8073-10        povna  verified 117, legacy_unverified 4
+80731-10       povna  verified 247, legacy_unverified 54
+80732-10       povna  legacy_unverified 226
+435-15         povna  verified 24, legacy_unverified 160
+1798-12        povna  verified 1, legacy_unverified 125
+n0001415-13    povna  legacy_unverified 2
+v0814750-19    povna  legacy_unverified 11
+3262-15        povna  legacy_unverified 16
+3674-17        povna  legacy_unverified 55
+322-08         povna  legacy_unverified 148
+v0025414-15    povna  legacy_unverified 4
+v1845910-21    povna  legacy_unverified 9
+995_j67        odyn   verified 1
+2947-14        povna  legacy_unverified 64
+5076-17        povna  verified 1, legacy_unverified 15
+v1200910-18    povna  legacy_unverified 12
+64/2022        povna  legacy_unverified 22
+1700-18        povna  verified 1, legacy_unverified 91
+2825-20        povna  legacy_unverified 2
+1023-12        povna  legacy_unverified 45
+2262-12        povna  legacy_unverified 90
+2597-19        povna  legacy_unverified 35
+393/96-вр      povna  legacy_unverified 25
+2939-17        povna  legacy_unverified 20
+1404-19        povna  legacy_unverified 79
+2755-17        chynna verified 1, legacy_unverified 2
+v0028750-23    povna  legacy_unverified 1
+1697-18        povna  legacy_unverified 43
+2011-12        povna  legacy_unverified 111
+2704-19        povna  legacy_unverified 25
+2657-12        povna  legacy_unverified 31
+2232-12        povna  legacy_unverified 150
+1058-15        povna  legacy_unverified 118
+2201-20        odyn   verified 1
+2768-14        povna  legacy_unverified 177
+3354-20        povna  legacy_unverified 3
+3477-15        povna  legacy_unverified 4
+389-19         povna  legacy_unverified 36
+2343-12        povna  verified 2, legacy_unverified 73
+580-19         povna  legacy_unverified 62
+1788-12        povna  legacy_unverified 40
+3604-20        odyn   verified 1
+v0011740-14    odyn   verified 1
+
+Разом: verified 1074, legacy_unverified 2238, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+Звіт: /data/out_v41/legacy/2026-12-03/verify_stan.json
+
+>> exit=0

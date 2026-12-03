@@ -1,0 +1,62 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-12-03/http_requests.jsonl verify --nreg 435-15 --repair --include-legacy
+
+435-15         povna  verified 24, legacy_unverified 160
+
+Разом: verified 24, legacy_unverified 160, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+435-15 20090328: відновлено (legacy_unverified → verified)
+435-15 20090430: відновлено (legacy_unverified → verified)
+435-15 20090611: відновлено (legacy_unverified → verified)
+435-15 20090612: відновлено (legacy_unverified → verified)
+435-15 20090805: відновлено (legacy_unverified → verified)
+435-15 20091210: відновлено (legacy_unverified → verified)
+435-15 20091215: відновлено (legacy_unverified → verified)
+435-15 20100101: відновлено (legacy_unverified → verified)
+435-15 20100210: відновлено (legacy_unverified → verified)
+435-15 20100608: відновлено (legacy_unverified → verified)
+435-15 20100707: відновлено (legacy_unverified → verified)
+435-15 20100723: відновлено (legacy_unverified → verified)
+435-15 20100727: відновлено (legacy_unverified → verified)
+435-15 20100730: відновлено (legacy_unverified → verified)
+435-15 20100820: відновлено (legacy_unverified → verified)
+435-15 20101012: відновлено (legacy_unverified → verified)
+435-15 20110101: відновлено (legacy_unverified → verified)
+435-15 20110106: відновлено (legacy_unverified → verified)
+435-15 20110112: відновлено (legacy_unverified → verified)
+435-15 20110115: відновлено (legacy_unverified → verified)
+435-15 20110308: відновлено (legacy_unverified → verified)
+435-15 20110410: відновлено (legacy_unverified → verified)
+435-15 20110419: відновлено (legacy_unverified → verified)
+435-15 20110502: відновлено (legacy_unverified → verified)
+435-15 20110509: відновлено (legacy_unverified → verified)
+435-15 20110512: відновлено (legacy_unverified → verified)
+435-15 20110605: відновлено (legacy_unverified → verified)
+435-15 20110606: відновлено (legacy_unverified → verified)
+435-15 20110625: відновлено (legacy_unverified → verified)
+435-15 20110705: відновлено (legacy_unverified → verified)
+435-15 20110807: відновлено (legacy_unverified → verified)
+435-15 20110813: відновлено (legacy_unverified → verified)
+435-15 20110827: відновлено (legacy_unverified → verified)
+435-15 20110916: відновлено (legacy_unverified → verified)
+435-15 20111016: відновлено (legacy_unverified → verified)
+435-15 20111218: відновлено (legacy_unverified → verified)
+435-15 20120101: відновлено (legacy_unverified → verified)
+435-15 20120115: відновлено (legacy_unverified → verified)
+435-15 20120119: відновлено (legacy_unverified → verified)
+435-15 20120313: відновлено (legacy_unverified → verified)
+435-15 20120613: відновлено (legacy_unverified → verified)
+435-15 20121018: відновлено (legacy_unverified → verified)
+435-15 20121104: відновлено (legacy_unverified → verified)
+435-15 20121119: відновлено (legacy_unverified → verified)
+435-15 20121129: відновлено (legacy_unverified → verified)
+435-15 20121202: відновлено (legacy_unverified → verified)
+435-15 20130101: відновлено (legacy_unverified → verified)
+435-15 20130118: відновлено (legacy_unverified → verified)
+435-15 20130119: відновлено (legacy_unverified → verified)
+435-15 20130609: відновлено (legacy_unverified → verified)
+ЗУПИНКА ЗА БЮДЖЕТОМ: Потік https://data.rada.gov.ua/laws/show/435-15/ed20130804.txt перевищив локальний бюджет; отримано 0.79 MiB.
+Ціль: 160; відновлено: 50; залишено старий текст: 0; не вдалося: 0; пропущено: 0; залишилося невідновленими: 110 (зупинка: бюджет трафіку)
+  HTTP-запитів: 51; завантажено 73.31 MiB (після декомпресії; може відрізнятися від обліку сервера); 304: 0; з кешу: 0; перервано: 1; невдалих: 0
+  використано локального бюджету за добу: 150.01 / 150 MiB
+
+>> exit=1
