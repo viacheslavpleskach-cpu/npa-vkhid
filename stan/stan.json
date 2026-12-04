@@ -121,9 +121,21 @@
    "stopped": "бюджет трафіку (акт 435-15)",
    "changed_files": 278,
    "finished": "2026-12-03T08:33:23"
+  },
+  "2026-12-04": {
+   "status": "zaversheno",
+   "fixed": 93,
+   "kept": 2,
+   "failed": 0,
+   "mib": 150.0,
+   "current": "—",
+   "attempts": 1,
+   "stopped": "бюджет трафіку (акт 435-15)",
+   "changed_files": 94,
+   "finished": "2026-12-04T08:06:25"
   }
  },
- "legacy_left": 1863,
- "days_left": 6,
+ "legacy_left": 1768,
+ "days_left": 5,
  "ostannia_tyzhneva": "2026-12-02"
 }

@@ -1,0 +1,9 @@
+$ /usr/local/bin/python /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv --request-log /data/out_v41/legacy/2026-12-04/http_requests.jsonl verify --nreg 80732-10 --repair --include-legacy
+
+80732-10       povna  verified 226
+
+Разом: verified 226, legacy_unverified 0, corrupt 0, date_mismatch 0, missing 0; актів без картки (missing_card): 0
+legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.
+Відновлювати нічого.
+
+>> exit=0
