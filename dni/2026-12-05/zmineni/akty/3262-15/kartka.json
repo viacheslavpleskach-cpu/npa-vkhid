@@ -1,0 +1,458 @@
+{
+ "nreg": "3262-15",
+ "nazva": "Про доступ до судових рішень",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3262-15",
+ "perevireno": "2026-11-24T16:18:13+00:00",
+ "redaktsii": [
+  {
+   "ed": "20051222",
+   "data": "22.12.2005",
+   "umovna": false,
+   "data_na_saiti": "22.12.2005",
+   "opys": "Прийняття Верховна Рада України; Закон № 3262-IV",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "390d384f1e813036d9b5494f49eeabb8b7cec562573b35197f0ff964ed561916",
+   "document_date": "20051222",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20090507",
+   "data": "07.05.2009",
+   "umovna": false,
+   "data_na_saiti": "07.05.2009",
+   "opys": "Редакція, підстава - 1276-VI",
+   "podid": "0",
+   "pidstava": [
+    "1276-VI"
+   ],
+   "pidstava_nreg": [
+    "1276-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5418d153f3d58ff779f4a694b6696bbf58e11939a7c60a98b20296fc00661eeb",
+   "document_date": "20090507",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20100803",
+   "data": "03.08.2010",
+   "umovna": false,
+   "data_na_saiti": "03.08.2010",
+   "opys": "Редакція, підстава - 2453-VI",
+   "podid": "0",
+   "pidstava": [
+    "2453-VI"
+   ],
+   "pidstava_nreg": [
+    "2453-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "50a4b2b60ba7f02e346fa321b8aab22b661a0cccccd392580a961ee7a62b02b2",
+   "document_date": "20100803",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20111101",
+   "data": "01.11.2011",
+   "umovna": false,
+   "data_na_saiti": "01.11.2011",
+   "opys": "Редакція, підстава - 3674-VI",
+   "podid": "0",
+   "pidstava": [
+    "3674-VI"
+   ],
+   "pidstava_nreg": [
+    "3674-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a82a432fd4b3dd3717483cea327150b2aaaf231f5f3eb99eabef4765f59f4b27",
+   "document_date": "20111101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20111113",
+   "data": "13.11.2011",
+   "umovna": false,
+   "data_na_saiti": "13.11.2011",
+   "opys": "Редакція, підстава - 3932-VI",
+   "podid": "0",
+   "pidstava": [
+    "3932-VI"
+   ],
+   "pidstava_nreg": [
+    "3932-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "76dd917f865b99b0b236c288f74daaa5190f175e15ee1e726663a55cce18c5be",
+   "document_date": "20111113",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120615",
+   "data": "15.06.2012",
+   "umovna": false,
+   "data_na_saiti": "15.06.2012",
+   "opys": "Редакція, підстава - 4779-VI",
+   "podid": "0",
+   "pidstava": [
+    "4779-VI"
+   ],
+   "pidstava_nreg": [
+    "4779-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b6c74e8aaf11b2d6a29bdc3702fd126bef13939b3b1db6e2d00538e240cb5051",
+   "document_date": "20120615",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150328",
+   "data": "28.03.2015",
+   "umovna": false,
+   "data_na_saiti": "28.03.2015",
+   "opys": "Редакція, підстава - 192-VIII",
+   "podid": "0",
+   "pidstava": [
+    "192-VIII"
+   ],
+   "pidstava_nreg": [
+    "192-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dc1c2e1141f1f01e67949e76a23b5f576ae38a951b69938fc0483cdc5ece29e0",
+   "document_date": "20150328",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170105",
+   "data": "05.01.2017",
+   "umovna": false,
+   "data_na_saiti": "05.01.2017",
+   "opys": "Редакція, підстава - 1798-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1798-VIII"
+   ],
+   "pidstava_nreg": [
+    "1798-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5faefb86b797f6de897d2e35f7210916a1e7579836c0bc07cf158f98e252c65f",
+   "document_date": "20170105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20171215",
+   "data": "15.12.2017",
+   "umovna": false,
+   "data_na_saiti": "15.12.2017",
+   "opys": "Редакція, підстава - 2147а-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2147а-VIII"
+   ],
+   "pidstava_nreg": [
+    "2147а-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f4e092ddae81d7442cd1c8c90a45ba0ce072beb9edc6ce5c6e41ca273dc0cfb5",
+   "document_date": "20171215",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200428",
+   "data": "28.04.2020",
+   "umovna": false,
+   "data_na_saiti": "28.04.2020",
+   "opys": "Редакція, підстава - 361-IX",
+   "podid": "0",
+   "pidstava": [
+    "361-IX"
+   ],
+   "pidstava_nreg": [
+    "361-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3ac4577716c4bb7a9cb9aa16f110e5751ad9016399e4449aa77a6b0bba18db03",
+   "document_date": "20200428",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20201024",
+   "data": "24.10.2020",
+   "umovna": false,
+   "data_na_saiti": "24.10.2020",
+   "opys": "Редакція, підстава - 912-IX",
+   "podid": "0",
+   "pidstava": [
+    "912-IX"
+   ],
+   "pidstava_nreg": [
+    "912-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "22699a33693f631c3617a47b91989f5b7674f63af21601079974fee593b32c40",
+   "document_date": "20201024",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210423",
+   "data": "23.04.2021",
+   "umovna": false,
+   "data_na_saiti": "23.04.2021",
+   "opys": "Редакція, підстава - 1357-IX",
+   "podid": "0",
+   "pidstava": [
+    "1357-IX"
+   ],
+   "pidstava_nreg": [
+    "1357-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "314b5f42da6e7205f5172a8c5a70acbdeaa17ebde4bab5ee012858a9c5b61354",
+   "document_date": "20210423",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230331",
+   "data": "31.03.2023",
+   "umovna": false,
+   "data_na_saiti": "31.03.2023",
+   "opys": "Редакція, підстава - 2849-IX",
+   "podid": "0",
+   "pidstava": [
+    "2849-IX"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "legacy_unverified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-05T06:14:08+00:00",
+    "api_sha256": "f2cc4829fab614cf8ef44a49dc72029b3acef68763b1319d8a1565fae329ca19",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …иків,військовозобов'язанихтарезервістів\",відомостей,необхіднихдлязабезпеченняведеннявійськовогооблік… / API: …иків,військовозобов'язанихтарезервістів\"(1951-19),відомостей,необхіднихдлязабезпеченняведеннявійсько…"
+   }
+  },
+  {
+   "ed": "20240101",
+   "data": "01.01.2024",
+   "umovna": false,
+   "data_na_saiti": "01.01.2024",
+   "opys": "Редакція, підстава - 3295-IX",
+   "podid": "0",
+   "pidstava": [
+    "3295-IX"
+   ],
+   "pidstava_nreg": [
+    "3295-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "legacy_unverified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-05T06:14:16+00:00",
+    "api_sha256": "aaa5d4eb01920673160f66659c5bbf860e0d9e31ebdee18fd8101aea360e4865",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ейтадокументівукримінальнихпровадженнях,ухвалгосподарськогосудупронаданнядозволуорганамАнтимонопольн… / API: …ейтадокументівукримінальнихпровадженнях,якіпідлягаютьоприлюдненнюнеранішедняїхзверненнядовиконання.С…"
+   }
+  },
+  {
+   "ed": "20250325",
+   "data": "25.03.2025",
+   "umovna": false,
+   "data_na_saiti": "25.03.2025",
+   "opys": "Редакція, підстава - 4112-IX",
+   "podid": "0",
+   "pidstava": [
+    "4112-IX"
+   ],
+   "pidstava_nreg": [
+    "4112-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ccefc68b8e3207b17d81adc3235ed15cdeea2a8583291304ca9fe909d4c3330a",
+   "document_date": "20250325",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-05T06:14:24+00:00",
+    "txt_sha256": "a80db3546777b93313063e552f29cb3d36f7dd361f5505fa6e68a0157dd1cf5f",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3262-15/ed20250325.htm",
+    "vidnovleno_indeksiv": 2
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "з дня початку функціонування підсистеми (модуля) Єдиної судової інформаційно-телекомунікаційної системи, що забезпечує функціонування Єдиного державного реєстру судових рішень",
+   "opys": "Редакція, підстава - 2147а-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2147а-VIII"
+   ],
+   "pidstava_nreg": [
+    "2147а-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "з дня початку функціонування підсистеми (модуля) Єдиної судової інформаційно-телекомунікаційної системи, що забезпечує функціонування Єдиного державного реєстру судових рішень",
+   "tekst": true,
+   "text_status": "legacy_unverified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.12.2005",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.06.2006",
+   "opys": "Набрання чинності Стан: Чинний"
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250325",
+  "edcnt": 16,
+  "orgdat": "20051222",
+  "orgnum": "3262-IV",
+  "poddat": "20250325",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4112-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 16 з edcnt=16",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 16,
+   "json_valid_dates": 16,
+   "doc_update_added": [],
+   "datred": "20250325",
+   "editions_total": 16,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 0,
+   "legacy_unverified": 15,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 15
+  },
+  "all_texts_verified": false,
+  "doc_update_modified": "2026-02-16T08:00:34",
+  "sync_version": "4.1.7",
+  "checked_at": "2026-11-24T16:18:13+00:00",
+  "snapshot_only": false
+ }
+}
